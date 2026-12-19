@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mypulse.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "InventoryScreenMixin",
+    "HeldItemRendererMixin",
+    "ClientWorldMixin",
+    "InGameHudMixin",
+    "EntityRenderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
